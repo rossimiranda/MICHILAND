@@ -66,7 +66,7 @@ def pantalla_datos():
                         TELEFONO, EMAIL\
                         ) VALUES (?, ?, ?, ?, ?, ?, ?)""",
                         ( nombre, apellidos, edad, ciudad, codigo_postal,
-                        telefono, email, "particular"
+                        telefono, email
                     ))
                 conn.commit()
                 id_usuario = cursor.lastrowid
@@ -288,3 +288,4 @@ if "pantalla" in st.session_state:
         pantalla_michitest()
     elif st.session_state.pantalla == "estado":
         pantalla_estado()
+
